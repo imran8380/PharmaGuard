@@ -1,0 +1,13 @@
+target/
+build-out/
+out/
+*.class
+*.jar
+*.exe
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+*.db
+*.sqlite
+*.sqlite3
